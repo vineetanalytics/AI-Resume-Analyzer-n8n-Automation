@@ -117,6 +117,27 @@ AI-Resume-Analyzer-n8n-Automation
 
 ---
 
+## How to Use
+
+1. Download or clone this repository.
+
+2. Import the `AI-Resume-Analyzer.json` workflow file into your n8n workspace.
+
+3. Configure your own credentials:
+   - Google Gemini API
+   - Gmail OAuth
+   - CloudConvert PDF Conversion
+
+4. Activate the workflow in n8n.
+
+5. Open the generated form URL.
+
+6. Upload a resume PDF and submit the form.
+
+7. The workflow will analyze the resume and send the ATS analysis report PDF to the provided email address.
+
+---
+
 ## Use Cases
 
 - Resume screening automation
