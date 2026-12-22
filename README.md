@@ -1,95 +1,127 @@
-# AI Resume Analyzer Automation
+# 🚀 AI Resume Analyzer Automation
 
-An AI-powered Resume Analyzer built using **n8n workflow automation** and **Google Gemini AI**.
-
-This project automatically analyzes uploaded resumes, evaluates ATS compatibility, generates recruiter-style feedback, creates a professional PDF report, and delivers the report through email.
+An AI-powered resume analysis system built using **n8n Workflow Automation** and **Google Gemini AI** that automatically reviews resumes, evaluates ATS compatibility, generates recruiter-style feedback, and delivers a professional PDF report.
 
 ---
 
-## Project Overview
+## 📌 Project Overview
 
-Resume screening is a time-consuming process for recruiters. This automation streamlines the initial review process by extracting resume content, analyzing candidate skills, evaluating ATS compatibility, and generating actionable feedback automatically.
+Resume screening is a time-consuming process for recruiters and candidates.
 
-The workflow works like a recruiter reviewing a resume and provides insights to improve job readiness.
+This automation streamlines the initial resume review process by extracting resume content, analyzing candidate skills, evaluating ATS compatibility, and generating actionable improvement suggestions using Artificial Intelligence.
+
+The workflow works as an AI recruitment assistant that helps candidates understand their resume quality and improve job readiness.
 
 ---
 
-## Features
+## ✨ Features
 
 - Resume upload through web form
-- PDF text extraction
+- Automatic PDF text extraction
 - AI-powered resume analysis
 - ATS compatibility scoring
 - Skills and experience evaluation
-- Project review
+- Project analysis
 - Resume improvement suggestions
 - Recommended job roles
-- PDF report generation
+- Professional PDF report generation
 - Automated email delivery
 
 ---
 
-## Workflow
+## 🛠️ Tech Stack
 
-```text
+| Technology | Purpose |
+|---|---|
+| n8n | Workflow Automation |
+| Google Gemini AI | Resume Analysis & Feedback Generation |
+| HTML/CSS | Report Design |
+| CloudConvert API | PDF Conversion |
+| Gmail Integration | Automated Email Delivery |
+| PDF Processing | Resume Text Extraction |
+
+---
+
+## 🔄 Workflow
+
+```
 Resume Upload
-      ↓
+↓
 n8n Form Trigger
-      ↓
+↓
 PDF Text Extraction
-      ↓
-Resume Content Processing
-      ↓
+↓
+Resume Data Processing
+↓
 Google Gemini AI Analysis
-      ↓
-HTML Report Generation
-      ↓
-HTML to PDF Conversion
-      ↓
-Email Report Delivery
+↓
+ATS Score & Feedback Generation
+↓
+HTML Report Creation
+↓
+PDF Conversion
+↓
+Email Delivery
 ```
 
 ---
 
-## Tech Stack
+## 🤖 AI Resume Analysis
 
-- n8n Workflow Automation
-- Google Gemini AI
-- HTML/CSS
-- CloudConvert PDF Conversion
-- Gmail Integration
-- PDF Processing
+The AI evaluates:
 
----
+- ATS compatibility score
+- Candidate profile summary
+- Technical skills
+- Experience relevance
+- Project quality
+- Resume strengths
+- Improvement areas
+- Suitable job roles
 
-## How It Works
+Example:
 
-1. User uploads a resume through the form.
-2. Resume text is extracted automatically.
-3. Extracted content is analyzed using Google Gemini AI.
-4. ATS score and recruiter feedback are generated.
-5. HTML report is converted into PDF.
-6. PDF analysis report is sent to the candidate through email.
+```
+ATS Score:
+85/100
 
----
+Strengths:
+Strong SQL, Excel and Power BI projects
 
-## Report Includes
+Improvement:
+Add more measurable project outcomes
 
-- Candidate Profile Summary
-- ATS Compatibility Score
-- Skills Assessment
-- Experience Review
-- Project Analysis
-- Resume Strengths
-- Areas for Improvement
-- Recommended Job Roles
-- Recruiter Feedback
+Recommended Roles:
+Junior Data Analyst
+BI Analyst
+MIS Analyst
+```
 
 ---
 
-## Project Structure
+## 🏗️ System Architecture
 
-```text
+```
+Resume Input
+↓
+PDF Processing
+↓
+n8n Workflow
+↓
+Google Gemini AI
+↓
+HTML Report Generation
+↓
+PDF Conversion
+↓
+Email Delivery
+```
+
+---
+
+## 📂 Project Structure
+
+```
 AI-Resume-Analyzer-n8n-Automation
 │
 ├── README.md
@@ -98,100 +130,80 @@ AI-Resume-Analyzer-n8n-Automation
 │   └── AI-Resume-Analyzer.json
 │
 └── screenshots
-    ├── workflow.png
-    ├── resume-upload-form.png
-    ├── resume-analysis-report.png
-    └── email-delivery.png
+├── workflow.png
+├── resume-upload-form.png
+├── resume-analysis-report.png
+└── email-delivery.png
 ```
 
 ---
 
-## Setup Instructions
+## ⚙️ Setup Instructions
 
 1. Import the n8n workflow JSON file.
-2. Configure Google Gemini API credentials.
-3. Configure Gmail credentials.
-4. Configure PDF conversion service.
-5. Activate the workflow.
-6. Submit a resume to generate the report.
+
+2. Configure required credentials:
+
+- Google Gemini API
+- Gmail OAuth
+- CloudConvert API
+
+3. Activate the workflow.
+
+4. Open the generated form URL.
+
+5. Upload a resume PDF.
+
+The system will automatically analyze the resume and send the generated PDF report through email.
 
 ---
 
-## How to Use
+## 📸 Screenshots
 
-1. Download or clone this repository.
-
-2. Import the `AI-Resume-Analyzer.json` workflow file into your n8n workspace.
-
-3. Configure your own credentials:
-   - Google Gemini API
-   - Gmail OAuth
-   - CloudConvert PDF Conversion
-
-4. Activate the workflow in n8n.
-
-5. Open the generated form URL.
-
-6. Upload a resume PDF and submit the form.
-
-7. The workflow will analyze the resume and send the ATS analysis report PDF to the provided email address.
-
----
-
-## Use Cases
-
-- Resume screening automation
-- HR workflow automation
-- Recruitment process improvement
-- Career guidance platforms
-- Resume optimization assistance
-
----
-
-## Future Improvements
-
-- Job description matching
-- Resume scoring comparison
-- OCR support for scanned resumes
-- Candidate analytics dashboard
-- Multiple resume format support
-
----
-
-## Screenshots
-
-### n8n Workflow Automation
-
-Complete workflow showing resume processing, AI analysis, PDF generation, and email delivery.
+### n8n Workflow
 
 ![Workflow](screenshots/workflow.png)
 
-
 ### Resume Upload Form
 
-User interface for uploading resumes.
+![Upload Form](screenshots/resume-upload-form.png)
 
-![Resume Upload Form](screenshots/resume-upload-form.png)
+### AI Resume Analysis Report
 
-
-### Resume Analysis Report
-
-Generated ATS resume analysis report with recruiter feedback.
-
-![Resume Report](screenshots/resume-analysis-report.png)
-
+![Report](screenshots/resume-analysis-report.png)
 
 ### Email Delivery
 
-Automated email delivery of the generated PDF report.
-
-![Email Delivery](screenshots/email-delivery.png)
+![Email](screenshots/email-delivery.png)
 
 ---
 
-## Author
+## 🎯 Use Cases
+
+- Automated resume screening
+- HR recruitment assistance
+- Candidate evaluation systems
+- Resume optimization platforms
+- Career guidance tools
+
+---
+
+## 🔮 Future Improvements
+
+- Resume vs Job Description matching
+- AI-generated application messages
+- Resume scoring comparison
+- OCR support for scanned resumes
+- Candidate analytics dashboard
+
+---
+
+## 👨‍💻 Author
 
 **Vineet Shukla**
 
+GitHub:  
+https://github.com/vineetanalytics
+
 LinkedIn:  
-https://www.linkedin.com/in/vineetshukla1206
+https://www.linkedin.com/in/vineetshukla1206/
